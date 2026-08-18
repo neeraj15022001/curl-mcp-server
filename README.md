@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/neeraj15022001-curl-mcp-server-badge.png)](https://mseep.ai/app/neeraj15022001-curl-mcp-server)
+
 # Curl MCP Server
 
 A Model Context Protocol (MCP) server that provides secure curl command execution capabilities through terminal shell integration.
